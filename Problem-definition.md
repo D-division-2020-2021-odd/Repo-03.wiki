@@ -11,3 +11,4 @@ Due to pandemic situation and shortage of ventilators , people suffering from he
 |3|Is the automated ambu bag user friendly?|Yes|Objective|
 |4|Is the ambu bag automatic or semi automatic?|Semi automatic|Objective|
 |5|Is it portable or static?|Portable|Objective|
+|6
