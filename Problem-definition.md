@@ -46,4 +46,6 @@ Automatic ambu bag should be safe and hygienic. It should be user friendly. The 
 |4.|the age group of the people using the automated ambu bag must be between to 50-60 years|
 
 ### Problem Definition Version-2:
-Automatic ambu bag should be safe and hygienic. It should be user friendly. The automatic ambu bag should be semi automatic and portable. The cost and weight of the machine must not exceed Rs.5000 and 3kgs. It must work continuously for 3hrs once charged and the age group of people using this machine must be between 50-60 years .
+Automatic ambu bag should be safe and hygienic. It should be user friendly. The automatic ambu bag should be semi automatic and portable. The cost and weight of the machine must not exceed Rs.5000 and 3kgs. It must work continuously for 3hrs once charged and the age group of people using this machine must be between 50-60 years.
+
+##Identifying Functions
