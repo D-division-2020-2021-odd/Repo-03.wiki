@@ -27,3 +27,13 @@
 
 ## Function Clustering 
 
+
+
+
+
+
+
+## Sub systems identified
+1. Squeezing unit
+2. Regulating unit
+3. Indicating unit
