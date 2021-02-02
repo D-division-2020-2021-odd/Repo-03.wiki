@@ -1,11 +1,10 @@
-  # Conceptual Design
 ## Establishing functions 
 
 |SL NO.|Functions|
 |---|---|
 |1.|Hold the ambu bag|
 |2.|indicte when machine is on|
-|3.|Place the rod|
+|3.|Place the rod/SENSE THE AMBU BAG|
 |4.|squeeze the ambu bag|
 |5.|remove the rod|
 |6.|indicate process|
@@ -38,9 +37,5 @@
 2. Regulating unit
 3. Indicating unit
 
-
-
-
-
-
+## Establishing means-Morphological chart
 
