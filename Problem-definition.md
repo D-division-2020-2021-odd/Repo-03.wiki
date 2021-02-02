@@ -48,4 +48,15 @@ Automatic ambu bag should be safe and hygienic. It should be user friendly. The 
 ### Problem Definition Version-2:
 Automatic ambu bag should be safe and hygienic. It should be user friendly. The automatic ambu bag should be semi automatic and portable. The cost and weight of the machine must not exceed Rs.5000 and 3kgs. It must work continuously for 3hrs once charged and the age group of people using this machine must be between 50-60 years.
 
-##Identifying Functions
+## Identifying Functions
+
+|Sl no.|Functions|
+|----|----|
+|1.|Pumping the air|
+|2.|Hold the ambu bag|
+|3.|Adjut level of pressure|
+|4.|Indicate when the machine is on/off|
+|5.|Indicate battery status|
+
+### Problem definition Version-3:
+Automatic ambu bag should be safe and hygienic. It should be user friendly. The automatic ambu bag should be semi automatic and portable. The cost and weight of the machine must not exceed Rs.5000 and 3kgs. It must work continuously for 3hrs once charged and the age group of people using this machine must be between 50-60 years. It will hold the ambu bag and pump air with the help of mechanisms. Automatic ambu bag will adjust the level of pressure. It will indicate when the machine is on/off and also the battery status. 
