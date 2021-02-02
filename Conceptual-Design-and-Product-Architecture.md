@@ -39,3 +39,8 @@
 
 ## Establishing means-Morphological chart
 
+![](https://github.com/D-division-2020-2021-odd/Repo-03/blob/main/morphological%20chart%20.png?raw=true)
+
+## Concept Generation
+
+### Concept-1
