@@ -20,3 +20,30 @@ Due to pandemic situation and shortage of ventilators , people suffering from he
 |12|Does the automated ambu bag adjust the level of pressure?|It does|Function|
 |13|Is there an indication when the machine is on or off?|Yes, there will be an indication|Function|
 |14|Does it indicate about the battery status?|Yes, it indicates one hour prior|Function|
+
+
+
+## Identifying objectives
+
+|Sl no.|Objectives|
+|----|----|
+|1.|Machine should be safe|
+|2.|Machine should be hygienic|
+|3.|Machine should be user friendly|
+|4.|Machine should be semi automatic|
+|5.|Machine should be portable|
+
+### Problem definition Version-1:
+Automatic ambu bag should be safe and hygienic. It should be user friendly. The automatic ambu bag should be semi automatic and portable.
+
+## Identifying Constraints
+
+|Sl no.|Constraints|
+|----|---|
+|1.|cost of the machine should not exceed Rs.5000|
+|2.|weight of the machine must not exceed 3 kg|
+|3.|The working of machine must last for 3-4 hours once charge|
+|4.|the age group of the people using the automated ambu bag must be between to 50-60 years|
+
+### Problem Definition Version-2:
+Automatic ambu bag should be safe and hygienic. It should be user friendly. The automatic ambu bag should be semi automatic and portable. The cost and weight of the machine must not exceed Rs.5000 and 3kgs. It must work continuously for 3hrs once charged and the age group of people using this machine must be between 50-60 years .
