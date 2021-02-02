@@ -37,3 +37,10 @@
 1. Squeezing unit
 2. Regulating unit
 3. Indicating unit
+
+
+
+
+
+
+
