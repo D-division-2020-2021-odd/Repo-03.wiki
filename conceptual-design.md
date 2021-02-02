@@ -1,1 +1,29 @@
+  # Conceptual Design
+## Establishing functions 
+
+|SL NO.|Functions|
+|---|---|
+|1.|Hold the ambu bag|
+|2.|indicte when machine is on|
+|3.|Place the rod|
+|4.|squeeze the ambu bag|
+|5.|remove the rod|
+|6.|indicate process|
+|7.|regulate pressure|
+|8.|indicate when process is completed|
+
+
+
+
+
+## Function Tree
+
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-03/blob/main/function%20tree.png?raw=true) 
+
+
+
+
+
+## Function Clustering 
+
