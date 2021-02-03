@@ -16,3 +16,7 @@
 
 ## Existing solutions:
 
+https://en.wikipedia.org/wiki/Bag_valve_mask
+
+## Information gathered:
+
