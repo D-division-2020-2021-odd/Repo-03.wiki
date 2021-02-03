@@ -19,7 +19,7 @@ https://en.wikipedia.org/wiki/Bag_valve_mask
 
 ## Existing solutions:
 
-
+https://www.youtube.com/watch?v=IdbxZeLxQQw
 
 ## Information gathered:
 
