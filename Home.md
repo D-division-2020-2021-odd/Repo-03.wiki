@@ -1,6 +1,7 @@
 ## Basics:
 
 * AMBU is an abbreviation for **Artificial Manual Breathing Unit**.
+https://en.wikipedia.org/wiki/Bag_valve_mask
 * Resuscitation is a process to give artificial ventilation. [via ambu bag, or mouth to mouth]
 * It is a **manual** resuscitator [ device which uses positive pressure to inflate the lungs for an unconscious person who is not breathing, to keep them alive]
 * It force-feeds air into lungs to inflate to keep person alive.
@@ -16,7 +17,7 @@
 
 ## Existing solutions:
 
-https://en.wikipedia.org/wiki/Bag_valve_mask
+
 
 ## Information gathered:
 
