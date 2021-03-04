@@ -1,5 +1,5 @@
-# virtual implementation
-|## Sl. No|Component name|Material made of|Quantity required|Specifications|
+## Bill of materials
+|Sl. No|Component name|Material made of|Quantity required|Specifications|
 |---|---|---|---|---|
 |1|Microcontroller|Arduino mega|1|At 2560|
 |2|Relay|-|1|-|
